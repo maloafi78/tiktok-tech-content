@@ -50,9 +50,9 @@ V8 = [
         T("العيب:", 80, INK, 720, 0.2),
         T("النسخ الكبيرة", 110, INK, 880, 0.8, "pop"),
         T("تحتاج جهاز قوي", 70, INK, 1040, 1.6)]},
-    {"bg": BLUE, "blob": blob(LEMON, [560, 560], [540, 780]), "items": [
+    {"bg": BLUE, "items": [
         T("بس Distill", 120, WHITE, 760, 0.2, "pop"),
-        T("تشغّل على أجهزة عادية", 72, WHITE, 950, 1.4),
+        T("تشغّل على أجهزة عادية", 72, LEMON, 950, 1.4),
         T("وبداية ممتازة للتجربة", 64, WHITE, 1080, 2.2)]},
     {"bg": LEMON, "blob": blob(BLUE, [600, 600], [540, 720]), "items": [
         T("تبي دليل التشغيل؟", 88, WHITE, 700, 0.15),
@@ -85,5 +85,9 @@ V9 = [
 ]
 
 # فيديو 7 يُبنى عبر motion-v7/build_v7.py (7 مشاهد) — لا تُدرجه هنا لتجنّب استبداله بنسخة قديمة.
-bm.VIDEOS = {"motion-v8": V8, "motion-v9": V9}
+ALL = {"motion-v8": V8, "motion-v9": V9}
+pick = sys.argv[1:] or list(ALL)
+bm.VIDEOS = {k: ALL[k] for k in pick if k in ALL}
+if not bm.VIDEOS:
+    raise SystemExit("no matching video: " + ", ".join(pick))
 bm.main()
