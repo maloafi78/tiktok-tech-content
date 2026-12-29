@@ -26,7 +26,7 @@
 
 ## ✅ حقائق تم التحقق منها (ديسمبر 2026)
 
-- **التطبيقات مجانية للاستخدام اليومي غالباً:** DeepSeek وQwen وKimi ودوباو — راجع `dsh-video12-دليل-المشاهد.md`.
+- **التطبيقات مجانية للاستخدام اليومي غالباً:** DeepSeek وQwen وKimi ودوباو — [الذاكرة/الأسعار في دليل 12](dsh-video12-دليل-المشاهد.md).
 - **التفكير العميق:** DeepSeek يدعم وضع التفكير (مفعّل افتراضياً في `deepseek-flash` و`deepseek-v4-pro`) — [DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)
 - **رفع الملفات والصور:** `deepseek-flash` يدعم Vision؛ وKimi يدعم استخراج محتوى الملفات (مجاناً حالياً) — [Kimi Pricing](https://platform.kimi.ai/docs/pricing/chat) • [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing)
 - **نصيحة التحقق من الإجابة:** ممارسة عامة موصى بها مع أي أداة ذكاء اصطناعي.
